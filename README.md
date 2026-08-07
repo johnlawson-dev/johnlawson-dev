@@ -1,16 +1,17 @@
-## Hi there 👋
+# John Lawson
 
-<!--
-**johnlawson-dev/johnlawson-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical GEO and AEO tools that help marketers, SEO professionals, agencies and developers improve content for AI-mediated discovery.
 
-Here are some ideas to get you started:
+## Citation Gap MCP
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Citation Gap MCP](https://github.com/johnlawson-dev/citation-gap-mcp) analyses webpages for factors that may influence AI citation potential.
+
+It helps users:
+
+- Audit a webpage’s GEO signals
+- Compare content with relevant competitors
+- Identify missing concepts and information-gain opportunities
+- Generate prioritised recommendations
+- Produce shareable hosted reports
+
+[Explore Citation Gap MCP](https://github.com/johnlawson-dev/citation-gap-mcp) · [Visit johnlawson.dev](https://johnlawson.dev)
